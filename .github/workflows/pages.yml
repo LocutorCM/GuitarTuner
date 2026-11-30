@@ -1,4 +1,4 @@
-name: Deploy Guitar Tuner PWA
+name: Deploy Guitar Tuner PWA # GitHub Pages
 on:
   push:
     branches: [main]

@@ -156,6 +156,7 @@ private fun TunerScreen(hasPermission: () -> Boolean, askPermission: (() -> Unit
       val tuner = AudioTuner({ pitch = it }, { error = it; active = false })
       audio = tuner
       scope.launch { tuner.start() }
+      Unit
      }
      if (hasPermission()) begin() else askPermission(begin)
     }

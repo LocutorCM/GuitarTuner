@@ -110,7 +110,7 @@ private fun TunerScreen(hasPermission: () -> Boolean, askPermission: (() -> Unit
    Text("PITCH DETECTION", color = muted, fontSize = 10.sp, letterSpacing = 2.5.sp, fontWeight = FontWeight.Bold)
    Spacer(Modifier.height(6.dp))
    Text(noteData?.first ?: "—", color = if (inTune) green else Color.White, fontSize = 68.sp, fontWeight = FontWeight.Black)
-   Text(if (p == null) "TOCA INICIAR Y PULSA UNA CUERDA" else if (inTune) "PERFECTAMENTE AFINADA" else if (cents < 0) "DEMASIADO GRAVE · SUBE" else "DEMASIADO AGUDA · BAJA",
+   Text(if (p == null) "TOCA INICIAR Y PULSA UNA CUERDA" else if (inTune) "PERFECTAMENTE AFINADA" else if (cents < 0) "GRAVE · APRIETA LA CUERDA" else "AGUDA · AFLOJA LA CUERDA",
     color = if (inTune) green else cyan, fontSize = 10.sp, fontWeight = FontWeight.Bold)
    Spacer(Modifier.height(12.dp))
    TuningGauge(needle, p != null, inTune)
